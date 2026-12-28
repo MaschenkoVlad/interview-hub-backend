@@ -399,3 +399,5 @@ See [AGENTS.md](AGENTS.md), [architecture](docs/architecture.md),
 [PRD](docs/prd.md), and [implementation plan](docs/implementation-plan.md).
 Git-managed content will remain canonical; PostgreSQL will store dynamic learning
 state. The frontend remains an independent repository.
+
+Hello World!
