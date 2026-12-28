@@ -1,0 +1,18 @@
+# Dedicated disposable PostgreSQL. Never mounts development data or reads .env.
+name: interview-hub-tests
+services:
+  postgres:
+    image: postgres:17.9-bookworm
+    environment:
+      POSTGRES_USER: interview_test
+      POSTGRES_PASSWORD: test_only_password
+      POSTGRES_DB: interview_hub_test
+    ports:
+      - "127.0.0.1:55436:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U interview_test -d interview_hub_test"]
+      interval: 2s
+      timeout: 3s
+      retries: 20

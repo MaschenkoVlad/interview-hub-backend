@@ -1,0 +1,32 @@
+# Synthetic schema fixture, not an editorially approved catalog card.
+frontmatter:
+  id: js-fixture-001
+  slug: fixture-question
+  title: "What does this synthetic example demonstrate?"
+  topic_id: javascript-promises
+  concept_id: js-promise-execution
+  difficulty: middle
+  priority: core
+  estimated_minutes: 3
+  status: published
+  content_revision: 1
+  tags: [javascript, promises]
+  prerequisites: [js-fixture-002]
+  source_references:
+    - title: "MDN: Promise"
+      url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+  technology_version: "ECMAScript 2015+"
+  last_verified_at: 2026-12-21
+  previously_difficult: false
+sections:
+  Quick Answer: "A synthetic short answer. It is used only for schema tests."
+  Standard Answer: |
+    A synthetic standard answer with a nested heading.
+
+    ### A detail
+
+    Keep this nested heading inside the Standard Answer.
+  Code Examples: |
+    ```javascript
+    const text = "## This is code, not a section";
+    ```

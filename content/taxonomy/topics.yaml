@@ -1,0 +1,9 @@
+topics:
+  - id: javascript-event-loop
+    slug: javascript-event-loop
+    title: JavaScript Event Loop
+    description: Browser tasks, microtasks, rendering, and explicit Node.js scheduling contrasts.
+  - id: javascript-promises
+    slug: javascript-promises
+    title: JavaScript Promises
+    description: Promise construction, reactions, and async/await.

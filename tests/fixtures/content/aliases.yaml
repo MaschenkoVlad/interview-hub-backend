@@ -1,0 +1,5 @@
+aliases:
+  - from_id: js-retired-001
+    to_id: js-current-001
+  - from_id: js-retired-002
+    to_id: js-current-001
