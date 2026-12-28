@@ -1,0 +1,75 @@
+{
+  "python": "3.13.2",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "samples_per_route": 100,
+  "transport": "in-process TestClient; no TCP, DB or external network",
+  "results": [
+    {
+      "cards": 50,
+      "markdown_bytes": 73140,
+      "startup_ms": 81.177,
+      "warm_http": {
+        "topics": {
+          "p50_ms": 0.349,
+          "p95_ms": 0.532,
+          "max_ms": 0.942
+        },
+        "questions": {
+          "p50_ms": 0.477,
+          "p95_ms": 0.684,
+          "max_ms": 1.096
+        },
+        "detail": {
+          "p50_ms": 0.339,
+          "p95_ms": 0.405,
+          "max_ms": 0.635
+        }
+      }
+    },
+    {
+      "cards": 500,
+      "markdown_bytes": 731890,
+      "startup_ms": 525.994,
+      "warm_http": {
+        "topics": {
+          "p50_ms": 0.33,
+          "p95_ms": 0.472,
+          "max_ms": 0.871
+        },
+        "questions": {
+          "p50_ms": 0.442,
+          "p95_ms": 0.499,
+          "max_ms": 0.554
+        },
+        "detail": {
+          "p50_ms": 0.338,
+          "p95_ms": 0.417,
+          "max_ms": 0.73
+        }
+      }
+    },
+    {
+      "cards": 2000,
+      "markdown_bytes": 2928890,
+      "startup_ms": 1744.371,
+      "warm_http": {
+        "topics": {
+          "p50_ms": 0.344,
+          "p95_ms": 0.408,
+          "max_ms": 0.752
+        },
+        "questions": {
+          "p50_ms": 0.595,
+          "p95_ms": 1.993,
+          "max_ms": 8.488
+        },
+        "detail": {
+          "p50_ms": 0.358,
+          "p95_ms": 0.691,
+          "max_ms": 7.168
+        }
+      }
+    }
+  ]
+}

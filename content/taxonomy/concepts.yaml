@@ -1,0 +1,45 @@
+concepts:
+  - id: js-task-queues
+    slug: task-queues
+    title: Tasks and microtasks
+    topic_id: javascript-event-loop
+    prerequisites: [js-promise-execution]
+  - id: js-promise-execution
+    slug: promise-execution
+    title: Synchronous executors and asynchronous reactions
+    topic_id: javascript-promises
+  - id: js-async-await
+    slug: async-await
+    title: Suspending and resuming an async function
+    topic_id: javascript-promises
+    prerequisites: [js-promise-execution]
+  - id: js-browser-scheduling
+    slug: browser-scheduling
+    title: Browser timers, task sources, and rendering
+    topic_id: javascript-event-loop
+    prerequisites: [js-task-queues]
+  - id: js-node-scheduling
+    slug: node-scheduling
+    title: Node.js phases and nextTick
+    topic_id: javascript-event-loop
+    prerequisites: [js-task-queues]
+  - id: js-promise-chaining
+    slug: promise-chaining
+    title: Resolution, chaining, and thenables
+    topic_id: javascript-promises
+    prerequisites: [js-promise-execution]
+  - id: js-promise-errors
+    slug: promise-errors
+    title: Error propagation and recovery
+    topic_id: javascript-promises
+    prerequisites: [js-promise-chaining]
+  - id: js-promise-combinators
+    slug: promise-combinators
+    title: Aggregating asynchronous outcomes
+    topic_id: javascript-promises
+    prerequisites: [js-promise-chaining]
+  - id: js-async-coordination
+    slug: async-coordination
+    title: Concurrent operations and cancellation
+    topic_id: javascript-promises
+    prerequisites: [js-async-await, js-promise-combinators]

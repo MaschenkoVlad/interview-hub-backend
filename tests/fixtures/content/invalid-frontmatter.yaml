@@ -1,0 +1,67 @@
+# Each case replaces one field of the otherwise valid published-card fixture.
+- field: id
+  value: ../outside
+- field: id
+  value: JS-promises-001
+- field: id
+  value: js--promises
+- field: id
+  value: js_promises
+- field: id
+  value: 123
+- field: id
+  value: "js-promises\n"
+- field: slug
+  value: " spaced-slug"
+- field: topic_id
+  value: javascript/promises
+- field: concept_id
+  value: ""
+- field: title
+  value: " \n\t"
+- field: difficulty
+  value: expert
+- field: priority
+  value: urgent
+- field: status
+  value: approved
+- field: estimated_minutes
+  value: 0
+- field: estimated_minutes
+  value: "3"
+- field: estimated_minutes
+  value: 3.0
+- field: estimated_minutes
+  value: true
+- field: content_revision
+  value: -1
+- field: content_revision
+  value: "1"
+- field: content_revision
+  value: false
+- field: tags
+  value: [promises, promises]
+- field: tags
+  value: [bad_tag]
+- field: prerequisites
+  value: [js-fixture-002, js-fixture-002]
+- field: prerequisites
+  value: [js-fixture-001]
+- field: last_verified_at
+  value: "2026-02-30"
+- field: last_verified_at
+  value: "2026-12-21T00:00:00Z"
+- field: last_verified_at
+  value: 2026-12-21T00:00:00Z
+- field: last_verified_at
+  value: 1797811200
+- field: technology_version
+  value: "   "
+- field: previously_difficult
+  value: "false"
+- field: previously_difficult
+  value: 1
+- field: quick_answer
+  value: "Answer text belongs in Markdown, not YAML."
+- field: documentation_links
+  value: []

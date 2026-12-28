@@ -1,0 +1,17 @@
+tracks:
+  - id: senior-frontend
+    slug: senior-frontend
+    title: Senior Frontend
+    topics:
+      - topic_id: javascript-event-loop
+        weight: 3
+      - topic_id: javascript-promises
+        weight: 3
+  - id: senior-full-stack
+    slug: senior-full-stack
+    title: Senior Full-Stack
+    topics:
+      - topic_id: javascript-event-loop
+        weight: 2
+      - topic_id: javascript-promises
+        weight: 3
